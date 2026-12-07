@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+~$*
+# Sorties de tests locaux
+out/
+*.compare.docx
+*.compare.pdf
+*.commente.docx
+.playwright-mcp/
+.claude/settings.local.json

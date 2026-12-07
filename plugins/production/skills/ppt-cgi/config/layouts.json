@@ -1,0 +1,11 @@
+{
+  "_commentaire": "TODO(métier) : remplacer les noms de layouts et les idx de placeholders par ceux du gabarit CGI officiel (python scripts/generer_ppt.py --lister-layouts). Les valeurs actuelles correspondent au modèle PowerPoint par défaut (anglais).",
+  "supprimer_slides_du_gabarit": true,
+  "types": {
+    "titre":         { "layout": "Title Slide",       "repli": 0, "placeholders": { "titre": 0, "sous_titre": 1 } },
+    "section":       { "layout": "Section Header",    "repli": 2, "placeholders": { "titre": 0, "sous_titre": 1 } },
+    "contenu":       { "layout": "Title and Content", "repli": 1, "placeholders": { "titre": 0, "puces": 1 } },
+    "deux_colonnes": { "layout": "Two Content",       "repli": 3, "placeholders": { "titre": 0, "gauche": 1, "droite": 2 } },
+    "fin":           { "layout": "Title Only",        "repli": 5, "placeholders": { "titre": 0 } }
+  }
+}

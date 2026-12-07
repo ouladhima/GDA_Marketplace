@@ -1,0 +1,18 @@
+{
+  "name": "analyse-documentaire",
+  "version": "0.1.0",
+  "description": "Comparaison de documents Word/PDF (surlignage couleur + commentaires) et ajout de commentaires (bulles) dans un fichier Word.",
+  "author": { "name": "Projet Grand Angle" },
+  "keywords": ["word", "docx", "pdf", "comparaison", "commentaires"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Analyse documentaire",
+    "shortDescription": "Comparer deux documents et commenter un Word",
+    "developerName": "Projet Grand Angle",
+    "category": "Productivity",
+    "defaultPrompt": [
+      "Compare ces deux versions du document",
+      "Ajoute des commentaires de relecture dans ce Word"
+    ]
+  }
+}

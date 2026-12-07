@@ -1,0 +1,26 @@
+{
+  "name": "grand-angle",
+  "interface": {
+    "displayName": "Grand Angle"
+  },
+  "plugins": [
+    {
+      "name": "analyse-documentaire",
+      "source": { "source": "local", "path": "./plugins/analyse-documentaire" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    },
+    {
+      "name": "automatisation",
+      "source": { "source": "local", "path": "./plugins/automatisation" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    },
+    {
+      "name": "production",
+      "source": { "source": "local", "path": "./plugins/production" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

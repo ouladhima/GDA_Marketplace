@@ -1,0 +1,10 @@
+{
+  "_commentaire": "TODO(métier) : remplacer par les noms de styles du gabarit Word CGI (python scripts/generer_word.py --lister-styles). Attention : un gabarit en français peut utiliser « Titre 1 », « Liste à puces »…",
+  "styles": {
+    "titres": ["Heading 1", "Heading 2", "Heading 3", "Heading 4"],
+    "paragraphe": "Normal",
+    "puces": "List Bullet",
+    "numeros": "List Number",
+    "tableau": "Table Grid"
+  }
+}

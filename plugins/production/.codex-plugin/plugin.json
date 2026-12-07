@@ -1,0 +1,18 @@
+{
+  "name": "production",
+  "version": "0.1.0",
+  "description": "Production de livrables au format CGI : présentations PowerPoint et documents Word construits à partir des gabarits officiels.",
+  "author": { "name": "Projet Grand Angle" },
+  "keywords": ["pptx", "docx", "powerpoint", "word", "charte-cgi"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Production CGI",
+    "shortDescription": "PowerPoint et Word au format CGI",
+    "developerName": "Projet Grand Angle",
+    "category": "Productivity",
+    "defaultPrompt": [
+      "Fais-moi une présentation CGI sur ce sujet",
+      "Rédige ce livrable au format Word CGI"
+    ]
+  }
+}
